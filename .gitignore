@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+
+# Student work — keep the repo clean for the next person who forks it.
+# (Comment these out if you WANT to commit your solution.)
+app.py
+outputs/
+
+# Keep the datasets tracked:
+!data/
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json

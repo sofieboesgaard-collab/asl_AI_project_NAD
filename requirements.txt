@@ -1,0 +1,9 @@
+# Python environment for the ASL -> CBF lab.
+# These are the libraries your Streamlit app will need; pinned so all
+# ~32 Codespaces build identically.
+numpy==1.26.4
+nibabel==5.2.1      # read BIDS NIfTI volumes + JSON sidecars
+pandas==2.2.2       # read *_aslcontext.tsv
+matplotlib==3.9.2   # render the CBF map
+scipy==1.13.1       # optional: smoothing / masking
+streamlit==1.38.0   # the app you will build
